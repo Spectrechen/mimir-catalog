@@ -58,6 +58,7 @@ The private key is kept offline and never used in CI.
 | `pi` | Pi | planned |
 | `antigravity-cli` | Antigravity CLI | planned |
 | `kimi-code` | Kimi Code CLI | planned |
+| `mistral-vibe` | Mistral Vibe | planned |
 
 ## Updating
 
