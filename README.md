@@ -33,9 +33,9 @@ The private key is kept offline and never used in CI.
 | `claude-desktop` | Claude Desktop | experimental |
 | `opencode` | opencode | supported |
 | `codex` | OpenAI Codex CLI | supported |
-| `gemini-cli` | Gemini CLI | planned |
-| `github-copilot-cli` | GitHub Copilot CLI | planned |
-| `cursor` | Cursor | planned |
+| `gemini-cli` | Gemini CLI | experimental |
+| `github-copilot-cli` | GitHub Copilot CLI | experimental |
+| `cursor` | Cursor | experimental |
 | `vscode-copilot` | VS Code (Copilot Chat) | planned |
 | `windsurf` | Windsurf / Devin Desktop | planned |
 | `goose` | goose | planned |
