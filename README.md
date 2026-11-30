@@ -36,7 +36,7 @@ The private key is kept offline and never used in CI.
 | `gemini-cli` | Gemini CLI | experimental |
 | `github-copilot-cli` | GitHub Copilot CLI | experimental |
 | `cursor` | Cursor | experimental |
-| `vscode-copilot` | VS Code (Copilot Chat) | planned |
+| `vscode-copilot` | VS Code (GitHub Copilot Chat) | planned |
 | `windsurf` | Windsurf / Devin Desktop | planned |
 | `goose` | goose | planned |
 | `cline` | Cline | planned |
@@ -59,6 +59,7 @@ The private key is kept offline and never used in CI.
 | `antigravity-cli` | Antigravity CLI | planned |
 | `kimi-code` | Kimi Code CLI | planned |
 | `mistral-vibe` | Mistral Vibe | planned |
+| `fx` | fx | planned |
 
 ## Updating
 
