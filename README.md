@@ -33,9 +33,9 @@ The private key is kept offline and never used in CI.
 | `claude-desktop` | Claude Desktop | experimental |
 | `opencode` | opencode | supported |
 | `codex` | OpenAI Codex CLI | supported |
-| `gemini-cli` | Gemini CLI | planned |
-| `github-copilot-cli` | GitHub Copilot CLI | planned |
-| `cursor` | Cursor | planned |
+| `gemini-cli` | Gemini CLI | experimental |
+| `github-copilot-cli` | GitHub Copilot CLI | experimental |
+| `cursor` | Cursor | experimental |
 | `vscode-copilot` | VS Code (Copilot Chat) | planned |
 | `windsurf` | Windsurf / Devin Desktop | planned |
 | `goose` | goose | planned |
@@ -57,6 +57,8 @@ The private key is kept offline and never used in CI.
 | `deepseek-harness` | DeepSeek Harness | planned |
 | `pi` | Pi | planned |
 | `antigravity-cli` | Antigravity CLI | planned |
+| `kimi-code` | Kimi Code CLI | planned |
+| `mistral-vibe` | Mistral Vibe | planned |
 
 ## Updating
 
