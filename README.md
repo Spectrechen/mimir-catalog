@@ -60,6 +60,7 @@ The private key is kept offline and never used in CI.
 | `kimi-code` | Kimi Code CLI | planned |
 | `mistral-vibe` | Mistral Vibe | planned |
 | `fx` | fx | planned |
+| `agentty` | agentty | planned |
 
 ## Updating
 
