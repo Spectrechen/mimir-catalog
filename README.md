@@ -61,6 +61,10 @@ The private key is kept offline and never used in CI.
 | `mistral-vibe` | Mistral Vibe | planned |
 | `fx` | fx | planned |
 | `agentty` | agentty | planned |
+| `risso` | Risso Agent | planned |
+| `qoder-cli` | Qoder CLI | planned |
+| `perplexity-cli` | Perplexity Computer CLI | planned |
+| `sakana-code` | Sakana Code | planned |
 
 ## Updating
 
