@@ -38,6 +38,7 @@ The private key is kept offline and never used in CI.
 | `cursor` | Cursor | experimental |
 | `vscode-copilot` | VS Code (GitHub Copilot Chat) | planned |
 | `windsurf` | Windsurf / Devin Desktop | planned |
+| `devin-cli` | Devin CLI | planned |
 | `goose` | goose | planned |
 | `cline` | Cline | planned |
 | `claw-code` | claw-code | planned |
